@@ -1,0 +1,22 @@
+{
+  "_comment": "HMA-OSS 应用列表隐藏配置最小结构示例。请勿直接使用本占位文件，需结合自身已安装应用、输入法与目标作用域自行构建完整模板。",
+  "configVersion": 1,
+  "templates": {
+    "example_whitelist": {
+      "isWhitelist": true,
+      "appList": [
+        "com.android.systemui",
+        "com.example.your_ime_package"
+      ]
+    }
+  },
+  "scope": {
+    "com.example.target_app": {
+      "useWhitelist": true,
+      "applyTemplates": [
+        "example_whitelist"
+      ],
+      "extraAppList": []
+    }
+  }
+}

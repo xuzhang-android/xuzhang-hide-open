@@ -1,0 +1,7 @@
+# KSU 系列内核特性配置占位示例
+# 说明：
+#   部分 KernelSU / 衍生内核分支提供可选的内核级隐藏特性（需先通过管理器确认内核已编译对应支持）。
+#   具体的 feature 名称、持久化格式及生效方式因内核分支与版本而异，请参考对应内核项目的官方文档自行配置。
+
+# FEATURE_NAME=<YOUR_KERNEL_FEATURE_NAME>
+# FEATURE_STATE=<ENABLED_OR_DISABLED>
