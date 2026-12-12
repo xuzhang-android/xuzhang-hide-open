@@ -1,0 +1,12 @@
+# 切勿提交本地二进制模块包或真实密钥配置
+modules/*.zip
+*.apk
+*.exe
+*.so
+*.jks
+*.keystore
+configs/keybox.xml
+configs/hma_preset.json
+configs/zygisk.conf
+.DS_Store
+Thumbs.db
