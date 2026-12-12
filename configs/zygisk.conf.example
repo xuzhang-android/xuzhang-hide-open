@@ -1,0 +1,13 @@
+# Zygisk 外置引擎策略参数占位模板
+# 实际存放路径通常位于 /data/adb/zygisksu/ 目录下的独立配置文件中。
+# 注意：以下数值均为占位符，请结合你的 Android 版本、Root 管理器及目标场景自行测试确定。
+
+# 卸载/排除策略模式（示例占位，请按外置 Zygisk 文档填入实际值）
+denylist_policy=<POLICY_VALUE>
+
+# 策略执行级别（示例占位，请按外置 Zygisk 文档填入实际值）
+denylist_enforce=<ENFORCE_VALUE>
+
+# 内存映射与链接器模式（不同内核与 ROM 表现存在差异，需自行实测）
+memory_type=<MEMORY_MODE>
+linker=<LINKER_MODE>
